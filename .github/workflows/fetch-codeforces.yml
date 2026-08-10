@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/fetch-codeforces.yml'
+  pull_request:
   workflow_dispatch:
 
 jobs:
